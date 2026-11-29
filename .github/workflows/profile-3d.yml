@@ -18,11 +18,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Redraw pixel city from live stats
+        run: python scripts/pixel_city.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add profile-3d-contrib
-          if git commit -m "Update 3D contribution graph"; then
+          git add profile-3d-contrib assets/pixel-city
+          if git commit -m "Update 3D contribution graph and pixel city stats"; then
             git push
           fi
