@@ -44,7 +44,7 @@ I take problems from requirements to production, and I help the teams around me 
 </tr></table>
 
 <p align="center">
-  <img width="100%" alt="Amit Rana's GitHub stats" src="https://www.gitskins.com/api/section/stats?username=humblef0ol&theme=matrix&mode=dark" />
+  <img width="100%" alt="Amit Rana's GitHub stats" src="https://www.gitskins.com/api/section/stats?username=humblef0ol&theme=github-dark&mode=dark" />
 </p>
 
 <img width="100%" alt="Unlocked projects: selected work" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=1000&pause=100000&color=FFD23F&background=0F0F1B&vCenter=true&width=860&height=46&repeat=false&lines=%3E+UNLOCKED+PROJECTS" />
@@ -52,7 +52,7 @@ I take problems from requirements to production, and I help the teams around me 
 <sub>Selected work</sub>
 
 <p align="center">
-  <img width="100%" alt="Selected open-source projects" src="https://www.gitskins.com/api/section/projects?username=humblef0ol&theme=matrix&repos=humblef0ol%2Fgrabbit%2Chumblef0ol%2Fmcp-sentry%2Chumblef0ol%2Fagent-eval-harness%2Chumblef0ol%2Fcoherence&mode=dark" />
+  <img width="100%" alt="Selected open-source projects" src="https://www.gitskins.com/api/section/projects?username=humblef0ol&theme=github-dark&repos=humblef0ol%2Fgrabbit%2Chumblef0ol%2Fmcp-sentry%2Chumblef0ol%2Fagent-eval-harness%2Chumblef0ol%2Fcoherence&mode=dark" />
 </p>
 
 | LVL | Project | What it does | Score |
@@ -91,7 +91,7 @@ I take problems from requirements to production, and I help the teams around me 
 </p>
 
 <p align="center">
-  <img width="100%" alt="Amit Rana's language breakdown" src="https://www.gitskins.com/api/section/stack?username=humblef0ol&theme=matrix&mode=dark" />
+  <img width="100%" alt="Amit Rana's language breakdown" src="https://www.gitskins.com/api/section/stack?username=humblef0ol&theme=github-dark&mode=dark" />
 </p>
 
 <img width="100%" alt="Level map: a year of contributions" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=1000&pause=100000&color=FFD23F&background=0F0F1B&vCenter=true&width=860&height=46&repeat=false&lines=%3E+LEVEL+MAP" />
